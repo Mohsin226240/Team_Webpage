@@ -1,0 +1,119 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: white;
+  overflow-x: hidden;
+}
+
+section.hero {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  margin: 20px;
+}
+
+.team-card {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(15px);
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  transition: 0.4s ease;
+  box-shadow: 0 0 10px rgba(0, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.team-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.4);
+}
+
+.team-card img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #00ffff99;
+  margin-bottom: 10px;
+  transition: 0.3s ease;
+}
+
+.team-card h5 {
+  font-weight: 600;
+  margin: 10px 0 5px;
+}
+
+.team-card p {
+  font-size: 0.9rem;
+  color: #d3d3d3;
+}
+
+.social-icons a {
+  color: white;
+  margin: 0 8px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  color: #00ffff;
+  text-shadow: 0 0 10px #00ffff;
+}
+
+.filter-btn {
+  border-radius: 25px;
+  margin: 0 5px;
+  transition: 0.3s ease;
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+  background-color: #00ffff;
+  color: black;
+  border: none;
+}
+
+.modal-content {
+  background: rgba(30, 30, 30, 0.95);
+  color: white;
+  border-radius: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.modal-body p {
+  color: #ccc;
+}
+
+/* Background floating shapes */
+.background-shapes {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 50%;
+  filter: blur(60px);
+  animation: float 10s infinite ease-in-out;
+}
+
+.shape:nth-child(1) { top: 10%; left: 20%; animation-delay: 0s; }
+.shape:nth-child(2) { top: 30%; left: 70%; animation-delay: 2s; }
+.shape:nth-child(3) { top: 60%; left: 40%; animation-delay: 4s; }
+.shape:nth-child(4) { top: 80%; left: 10%; animation-delay: 6s; }
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-40px) rotate(180deg); }
+}
